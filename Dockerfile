@@ -35,7 +35,7 @@ RUN --mount=type=secret,id=github_token,uid=$USER_UID <<-__EOF__
     if [ -f /run/secrets/github_token ]; then
         export GITHUB_TOKEN="$(cat /run/secrets/github_token)"
     fi
-    sh -c "$(curl -fsLS get.chezmoi.io)" -- -b ~/.local/bin init --apply --exclude=encrypted
+    sh -c "$(curl -fsLS get.chezmoi.io)" -- -b ~/.local/bin init --apply
 __EOF__
 
 CMD [ "bash", "--login" ]
