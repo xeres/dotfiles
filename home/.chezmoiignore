@@ -1,0 +1,5 @@
+{{- /* Skip encrypted files when the age identity in .chezmoi.toml.tmpl is absent. */ -}}
+{{ if not (stat (joinPath .chezmoi.homeDir ".config/chezmoi/key.txt")) }}
+{{-   warnf "age key not found; skipping encrypted files" }}
+repos/works/.gitconfig
+{{ end }}

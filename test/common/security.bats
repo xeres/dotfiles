@@ -22,6 +22,13 @@ setup() {
     [[ "$output" == *'exclude-newer = "7 days"'* ]]
 }
 
+@test "encrypted files are not deployed without the age key" {
+    if [[ -e "$HOME/.config/chezmoi/key.txt" ]]; then
+        skip "age key is present"
+    fi
+    [[ ! -e "$HOME/repos/works/.gitconfig" ]]
+}
+
 @test "gitconfig has includeIf for repos/works" {
     grep -q 'includeIf "gitdir:~/repos/works/"' "$HOME/.gitconfig"
 }

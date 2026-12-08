@@ -51,6 +51,7 @@ chezmoi がネイティブサポートする暗号化方式。広く使われて
 ## 🔗 関連ADR
 
 - Related: [ADR-0001 chezmoi を dotfiles 管理ツールとして採用する](ADR-0001-adopt-chezmoi-for-dotfiles-management.md)
+- Related: [ADR-0017 age の鍵がない環境では .chezmoiignore で暗号化ファイルを除外する](ADR-0017-ignore-encrypted-files-without-age-key.md)
 
 ## 📄 参考資料
 

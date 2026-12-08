@@ -9,8 +9,8 @@
 
 ## secrets 管理
 
-- When: 鍵なし環境で chezmoi apply --exclude=encrypted を実行する
-- Then: 暗号化ファイルがスキップされエラーにならない (CI 自体が鍵なし実行で検証済みのためテスト省略)
+- When: 鍵なし環境で chezmoi apply を実行する
+- Then: 暗号化ファイルが展開されない (鍵がある環境ではテストをスキップする)
 
 ## Git ワークスペース分離
 

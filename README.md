@@ -23,7 +23,7 @@ dotfiles for Ubuntu, Amazon Linux 2023 and macOS.
 
 ```bash
 PATH="$HOME/.local/bin:$PATH"
-sh -c "$(curl -fsLS get.chezmoi.io)" -- -b ~/.local/bin init --apply xeres --exclude=encrypted
+sh -c "$(curl -fsLS get.chezmoi.io)" -- -b ~/.local/bin init --apply xeres
 ```
 
 ## Test
